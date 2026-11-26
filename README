@@ -1,0 +1,26 @@
+Code for peer review: NCOMMS-26-042663-T
+
+### Verify set up (using examples in trained_models/):
+
+cd models
+python3 eval_model.py --module-name fe_predictor_tf_linc_meanz # MLP model
+python3 eval_model.py --module-name fe_predictor_tf_pw_size1   # PW model
+
+See the README files in the trained_models/ subdirectories, which contain the
+trained MLP and PW models used in the submitted manuscript.
+
+The module models/eval_model.py provides all methods required to perform
+calculations with the thermodynamic metric space.
+
+### Directory overview:
+
+  models/               : model architectures (fe_predictor_tf_linc_meanz,
+                          fe_predictor_tf_pw_size1) and eval_model.py
+  analysis/             : construction of the thermodynamic metric space
+  training/             : training the models from sequences and concentrations
+  phase_diagram/        : binary and ternary phase diagrams
+  trained_models/       : trained MLP and PW models used in the manuscript
+  sequence_data/        : the 20-residue IDR fragments (HPseq_str.npy)
+  sample_training_data/ : a small example training data set
+
+Each directory has its own README; commands are run from inside that directory.
