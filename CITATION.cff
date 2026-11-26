@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the preprint below."
+title: "idr-frag-tm: a thermodynamic metric for disordered protein mixtures"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Zhuang
+  - family-names: Yuan
+    given-names: Beijia
+    affiliation: Princeton University
+  - family-names: Rao
+    given-names: Mihir
+  - family-names: Reddy
+    given-names: Gautam
+  - family-names: Jacobs
+    given-names: William M.
+    affiliation: Princeton University
+repository-code: "https://github.com/wmjac/idr-frag-tm"
+license-url: "https://github.com/wmjac/idr-frag-tm/blob/main/LICENSE"
+keywords:
+  - intrinsically disordered proteins
+  - phase separation
+  - biomolecular condensates
+  - machine learning
+preferred-citation:
+  type: article
+  title: "A thermodynamic metric quantitatively predicts disordered protein partitioning and multicomponent phase behavior"
+  authors:
+    - family-names: Liu
+      given-names: Zhuang
+    - family-names: Yuan
+      given-names: Beijia
+    - family-names: Rao
+      given-names: Mihir
+    - family-names: Reddy
+      given-names: Gautam
+    - family-names: Jacobs
+      given-names: William M.
+  year: 2026
+  repository: arXiv
+  identifiers:
+    - type: other
+      value: "arXiv:2603.08300"
+  doi: "10.48550/arXiv.2603.08300"
+  url: "https://arxiv.org/abs/2603.08300"
